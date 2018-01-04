@@ -1,3 +1,9 @@
+#############################################################################
+############## Please keep this file IN SYNC with .npmignore ################
+##### (near-identical copy, but with a few additional files at the top) #####
+#############################################################################
+
+
 node_modules/**
 typings/**
 deployment.script/*.js
